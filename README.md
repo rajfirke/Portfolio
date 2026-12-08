@@ -3,7 +3,7 @@
 A copy of the template at <https://github.com/liuyang12/liuyang12.github.io> (Academic theme, MIT), with Raj's content in place of the template author's. The theme's code is copied unchanged. Only the personal content in `index.html` and `404.html` was edited.
 
 - Preview: from the repo root run `python3 -m http.server 8000`, then open <http://localhost:8000/>.
-- Live: GitHub Pages from the `main` branch, at <https://rajfirke.github.io/portfolio/>. The site is indexable.
+- Live: GitHub Pages from the `main` branch, at <https://rajfirke.github.io/Portfolio/>. The site is indexable.
 
 ## What was copied unchanged
 
