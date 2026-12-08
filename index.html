@@ -1,1113 +1,911 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-us">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <script>if ("scrollRestoration" in history) history.scrollRestoration = "manual";</script>
-  <title>Raj Firke</title>
-  <meta name="description" content="Software Engineer (AI) at Red Hat. Research on LLM evaluation and CoT process monitoring. Two first-author papers at EMNLP 2026 Main. Provena, PyTorch, vLLM.">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="generator" content="Source Themes Academic 4.5.0">
+
+  
+
+  
+  
+  
+  
+  
+    
+    
+    
+  
+  
+
   <meta name="author" content="Raj Firke">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23a855f7'/%3E%3Cstop offset='100%25' stop-color='%233b82f6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='20' fill='%23111'/%3E%3Ctext x='50' y='68' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='48' fill='url(%23g)'%3ERF%3C/text%3E%3C/svg%3E">
 
-  <!-- Open Graph -->
-  <meta property="og:type" content="website">
+  
+  
+  
+    
+  
+  <meta name="description" content="Raj Firke is a Software Engineer (AI) at Red Hat working on agentic systems, LLM evaluation, and chain-of-thought monitoring.">
+
+  
+
+
+  
+  
+  
+  <meta name="theme-color" content="#2962ff">
+  
+
+  
+  
+  
+  
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.0/css/all.css" integrity="sha384-aOkxzJ5uQz7WBObEZcHvV5JvRW3TUc2rNPA7pe3AwnsUohiw1Vj2Rgx2KSOkF5+h" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.2.5/jquery.fancybox.min.css" integrity="sha256-ygkqlh3CYSUri3LhQxzdcm0n1EQvH2Y+U5S2idbLtxs=" crossorigin="anonymous">
+
+    
+    
+    
+      
+    
+    
+      
+      
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/styles/github.min.css" crossorigin="anonymous" title="hl-light">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/styles/github.min.css" crossorigin="anonymous" title="hl-dark" disabled>
+      
+    
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.2.0/leaflet.css" integrity="sha512-M2wvCLH6DSRazYeZRIm1JnYyh22purTM+FDB5CsyxtQJYeKq83arPe5wgbNmcFXGqiSH2XR8dT/fJISVA1r/zQ==" crossorigin="anonymous">
+    
+
+    
+
+  
+
+  
+  
+  
+
+  
+  
+  
+  <link rel="stylesheet" href="css/academic.min.a79f1c7dc305f312b325f60e3ec3220f.css">
+
+  
+    
+    
+    
+    
+      
+    
+      
+    
+      
+    
+      
+    
+    
+    
+    <link rel="stylesheet" href="css/academic.cb5f65f25409d100b166359be9406b6b.css">
+  
+
+  <link rel="manifest" href="index.webmanifest">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/app-tile-32.png">
+<link rel="apple-touch-icon" type="image/png" sizes="192x192" href="img/app-tile-192.png">
+
+
+  <link rel="canonical" href="https://rajfirke.github.io/portfolio/">
+
+  
+  
+  
+  
+    
+    
+  
+  
+  <meta property="twitter:card" content="summary">
+  
+  <meta property="og:site_name" content="Raj Firke">
+  <meta property="og:url" content="https://rajfirke.github.io/portfolio/">
   <meta property="og:title" content="Raj Firke">
-  <meta property="og:description" content="Software Engineer (AI) at Red Hat. Research on LLM evaluation and CoT process monitoring. Two first-author papers at EMNLP 2026 Main.">
-  <meta property="og:url" content="https://rajfirke.github.io/Portfolio">
-  <link rel="canonical" href="https://rajfirke.github.io/Portfolio/">
+  <meta property="og:description" content="Software Engineer (AI) at Red Hat. Agentic systems, LLM evaluation, and chain-of-thought monitoring."><meta property="og:image" content="https://rajfirke.github.io/portfolio/img/app-tile-192.png">
+  <meta property="twitter:image" content="https://rajfirke.github.io/portfolio/img/app-tile-192.png"><meta property="og:locale" content="en-us">
+  
 
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Raj Firke">
-  <meta name="twitter:description" content="Software Engineer (AI) at Red Hat. Research on LLM evaluation and CoT process monitoring. Two first-author papers at EMNLP 2026 Main.">
+  
 
-  <meta name="theme-color" content="#000000">
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Raj Firke",
-    "jobTitle": "Software Engineer (AI)",
-    "worksFor": { "@type": "Organization", "name": "Red Hat" },
-    "alumniOf": { "@type": "CollegeOrUniversity", "name": "PCCOE, Pune" },
-    "url": "https://rajfirke.github.io/Portfolio/",
-    "sameAs": [
-      "https://github.com/rajfirke",
-      "https://linkedin.com/in/raj-firke",
-      "https://medium.com/@rajfirke23"
-    ],
-    "knowsAbout": [
-      "Agentic AI", "Model Context Protocol", "LLM Evaluation",
-      "Machine Learning", "PyTorch", "vLLM", "Open Source"
-    ]
-  }
-  </script>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="./css/base.css">
-  <link rel="stylesheet" href="./css/animations.css">
-  <link rel="stylesheet" href="./css/layout.css">
-  <link rel="stylesheet" href="./css/sections.css">
+  
+
+
+  
+
+
+  
+
+  
+    <link rel="preload" href="fonts/libertinus-sans/5.3.0/libertinus-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+  
+
+
+
+
+
+
+
+  
+
+
+
+
+  
+  
+  
+    
+    
+    
+  
+
+
+
+
+  <title>Raj Firke</title>
+
 </head>
 
-<body>
-  <!-- Preloader -->
-  <div class="preloader" aria-hidden="true">
-    <div class="preloader-inner">
-      <span class="preloader-monogram">RF</span>
-      <div class="preloader-bar"><div class="preloader-fill"></div></div>
+
+
+
+
+<body id="top" data-spy="scroll" data-offset="70" data-target="#navbar-main">
+
+  <nav class="navbar navbar-light fixed-top navbar-expand-lg py-0 compensate-for-scrollbar" id="navbar-main" data-autohide-delay="3000">
+  <div class="container">
+
+    
+      <a class="navbar-brand" href="#top">Raj Firke</a>
+      
+      <button type="button" class="navbar-toggler" data-toggle="collapse"
+              data-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span><i class="fas fa-bars"></i></span>
+      </button>
+      
+
+    
+    <div class="collapse navbar-collapse" id="navbar">
+
+      
+      
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item">
+          <a class="nav-link " href="#about" data-target="#about"><span>Home</span></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="#proj" data-target="#proj"><span>Publications</span></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="#accomplishments" data-target="#accomplishments"><span>Awards</span></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="#experience" data-target="#experience"><span>Experience</span></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="https://drive.google.com/file/d/1FTQ2ix2jh3fqu-6pfMkm6jC1ZptMxjTE/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span>Resume</span></a>
+        </li>
+      </ul>
+
     </div>
   </div>
+</nav>
 
-  <!-- ===== HEADER ===== -->
-  <header>
-    <nav class="container">
-      <div class="nav-left-side"></div>
+  
 
-      <button id="open-nav-menu" aria-label="Open navigation menu">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path fill-rule="evenodd" clip-rule="evenodd" d="M3 12C3 11.5858 3.33579 11.25 3.75 11.25H20.25C20.6642 11.25 21 11.5858 21 12C21 12.4142 20.6642 12.75 20.25 12.75H3.75C3.33579 12.75 3 12.4142 3 12Z" fill="white"/>
-          <path fill-rule="evenodd" clip-rule="evenodd" d="M3 6C3 5.58579 3.33579 5.25 3.75 5.25H15C15.4142 5.25 15.75 5.58579 15.75 6C15.75 6.41421 15.4142 6.75 15 6.75H3.75C3.33579 6.75 3 6.41421 3 6Z" fill="white"/>
-          <path fill-rule="evenodd" clip-rule="evenodd" d="M3 18C3 17.5858 3.33579 17.25 3.75 17.25H15C15.4142 17.25 15.75 17.5858 15.75 18C15.75 18.4142 15.4142 18.75 15 18.75H3.75C3.33579 18.75 3 18.4142 3 18Z" fill="white"/>
-        </svg>
-      </button>
-
-      <div class="wrapper">
-        <ul>
-          <li>
-            <button id="close-nav-menu" aria-label="Close navigation menu">
-              <svg width="47" height="47" viewBox="0 0 47 47" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M11.7505 11.7495L35.2505 35.2495" stroke="#A259FF" stroke-width="6"/>
-                <path d="M35.2502 11.7502L11.7502 35.2502" stroke="#A259FF" stroke-width="6"/>
-              </svg>
-            </button>
-          </li>
-          <li><a href="./" id="nav-home-link" data-route="" data-section="home">Home</a></li>
-          <li><a href="https://drive.google.com/file/d/1FTQ2ix2jh3fqu-6pfMkm6jC1ZptMxjTE/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume</a></li>
-          <li class="socials">
-            <p>Connect with me</p>
-            <div>
-              <a href="https://github.com/rajfirke" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              </a>
-              <a href="https://linkedin.com/in/raj-firke" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-              </a>
-              <a href="https://medium.com/@rajfirke23" aria-label="Medium" target="_blank" rel="noopener noreferrer">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zm7.42 0c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg>
-              </a>
-            </div>
-          </li>
-        </ul>
-      </div>
-    </nav>
-  </header>
-
-  <main>
-    <!-- ===== HERO ===== -->
-    <section id="home" class="greeting-section">
-      <div class="hero-aurora-bg"></div>
-      <canvas id="hero-galaxy"></canvas>
-
-      <div class="hero-content">
-        <p class="hero-greeting">Hi, I'm</p>
-        <h1 class="hero-name">Raj Firke</h1>
-        <p class="hero-tagline">Software Engineer (AI) at <span class="highlight-red">Red Hat</span></p>
-        <p class="hero-desc">Building AI infrastructure, AI Researcher, Contributor in PyTorch and vLLM, Maintainer of Provena, Mentor</p>
-        <div class="hero-cta">
-          <button class="btn-primary" id="whoami-btn" type="button">&gt; whoami</button>
-          <a href="https://drive.google.com/file/d/1FTQ2ix2jh3fqu-6pfMkm6jC1ZptMxjTE/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-outline">Resume</a>
-        </div>
-      </div>
-
-      <!-- Floating nav inside hero -->
-      <div class="navigation_container hero-nav-container">
-        <nav id="navigation" class="navigation scroll-down">
-          <div class="navigation_manager">
-            <ul id="navigation_link_wrapper" class="navigation_link-wrapper">
-              <li class="navigation_link navigation_selected"><a href="./" data-route="" data-section="home"><span>Introduction</span></a></li>
-              <li class="navigation_link"><a href="aboutme" data-route="aboutme" data-section="about"><span>About</span></a></li>
-              <li class="navigation_link"><a href="experience" data-route="experience" data-section="expid"><span>Experience</span></a></li>
-              <li class="navigation_link"><a href="skills" data-route="skills" data-section="skills"><span>Skills</span></a></li>
-              <li class="navigation_link"><a href="projects" data-route="projects" data-section="products"><span>Projects</span></a></li>
-              <li class="navigation_link"><a href="research" data-route="research" data-section="research"><span>Research</span></a></li>
-              <li class="navigation_link"><a href="opensource" data-route="opensource" data-section="opensource"><span>Open Source</span></a></li>
-              <li class="navigation_link"><a href="education" data-route="education" data-section="edu"><span>Education</span></a></li>
-              <li class="navigation_link"><a href="certificates" data-route="certificates" data-section="faqs"><span>Certificates</span></a></li>
-            </ul>
-          </div>
-        </nav>
-      </div>
-    </section>
-
-    <!-- ===== ABOUT / INTRODUCTION ===== -->
-    <section id="about" class="container about-section">
-      <div class="about-label">About</div>
-      <div class="about-grid">
-        <div class="about-text">
-          <p class="about-headline">I am a Software Engineer (AI) at <span class="highlight-red">Red Hat</span>.</p>
-          <p class="about-body">I work on agentic systems in production: MCP servers, diagnostics agents, and support automation that customers actually use.</p>
-          <p class="about-body">I work on LLM evaluation and chain-of-thought monitoring. I care about when a score or a trace stops being a trustworthy signal. I look at whether two models can share the same accuracy and still fail in different ways, and whether a chain that still looks clean is already getting riskier with depth.</p>
-          <p class="about-body">I belong in the overlap of shipping agents and measuring them. I maintain <a href="https://github.com/rajfirke/provena" class="about-highlight" target="_blank" rel="noopener noreferrer">Provena</a>. I contribute to PyTorch and vLLM. I mentor students who are starting the same kind of work.</p>
-          <blockquote class="about-quote">&ldquo;Half Engineer, Half Researcher.&rdquo;</blockquote>
-        </div>
-        <div class="about-visual">
-          <div class="about-lottie-wrapper">
-            <img
-              src="https://i.pinimg.com/736x/07/99/1f/07991fee32ff3133d2865eb4fe9192c8.jpg"
-              alt="Developer coding at desk with city skyline sunset view - lofi aesthetic"
-              style="width: 100%; height: 100%; object-fit: cover; border-radius: 24px;"
-              loading="lazy"
-            >
-          </div>
-        </div>
-      </div>
-      <div class="about-stats">
-        <div class="stat-card">
-          <span class="stat-number">2</span>
-          <span class="stat-label">Patents</span>
-        </div>
-        <div class="stat-card">
-          <span class="stat-number">5</span>
-          <span class="stat-label">Publications</span>
-        </div>
-        <div class="stat-card">
-          <span class="stat-number">3</span>
-          <span class="stat-label">OS Projects</span>
-        </div>
-        <div class="stat-card">
-          <span class="stat-number">2+</span>
-          <span class="stat-label">Years @ Red Hat</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== EXPERIENCE ===== -->
-    <section class="experience-section container" id="expid">
-      <div class="exp-label">Experience</div>
-      <div class="experience-container">
-        <div class="experience-item">
-          <div class="exp-icon"><img src="./assets/logos/redhat.png" alt="Red Hat"></div>
-          <h3>Red Hat, Pune</h3>
-          <p class="position">Software Engineer (AI), Agentic Experience</p>
-          <p class="date">December 2024 - Present</p>
-          <ul class="experience-highlights">
-            <li>Owning two projects end-to-end on the Attachment Diagnostics team — from architecture and technical decision-making through implementation, stakeholder alignment, and delivery.</li>
-            <li>Built and enhanced a Model Context Protocol (MCP) server with separate internal and external tool profiles for attachment-diagnostics workflows.</li>
-            <li>Built a Google ADK-based diagnostics agent with end-to-end auth (SSO → delegated identity → Bearer) that generates actionable troubleshooting guidance.</li>
-            <li>Owning ASA end-to-end — a customer-facing support automation system used by thousands daily. Proposed the AI direction to evolve it from a regex-based rule engine to a hybrid AI semantic/vector engine.</li>
-            <li>Built an AI-assisted triage workflow that cut a multi-day manual process to ~30 minutes.</li>
-            <li>Insights Rule Generator: reduced rule validation time from 15-20 minutes to under 2 minutes.</li>
-          </ul>
-        </div>
-        <div class="experience-item">
-          <div class="exp-icon"><img src="./assets/logos/redhat.png" alt="Red Hat"></div>
-          <h3>Red Hat, Pune</h3>
-          <p class="position">Software Engineer Apprenticeship</p>
-          <p class="date">June 2024 - December 2024</p>
-          <ul class="experience-highlights">
-            <li>Containerized a Python/Flask app integrated with MongoDB, RabbitMQ, and Celery, deployed on OpenShift with automated CI/CD pipelines.</li>
-            <li>Wrote 12 diagnostic Python rules for automated issue detection, strengthening rule logic and detection accuracy.</li>
-            <li>Deployed the Rule-Effectiveness project to QA and Stage environments, managing environment configuration and release readiness.</li>
-          </ul>
-        </div>
-        <div class="experience-item">
-          <div class="exp-icon"><img src="./assets/logos/persistent.png" alt="Persistent Systems"></div>
-          <h3>Persistent Systems, Pune</h3>
-          <p class="position">SDET Trainee</p>
-          <p class="date">January 2024 - June 2024</p>
-          <ul class="experience-highlights">
-            <li>Intensive SDET training: Java, Selenium, Maven, and Manual Testing. Built and executed test scripts in real-time testing scenarios.</li>
-            <li>Achieved top performance in the internship assessment.</li>
-          </ul>
-        </div>
-        <div class="experience-item">
-          <div class="exp-icon"><img src="./assets/logos/brainchain.png" alt="BrainChain"></div>
-          <h3>BrainChain, Pune</h3>
-          <p class="position">Software Developer</p>
-          <p class="date">December 2023 - April 2024</p>
-          <ul class="experience-highlights">
-            <li>Designed and developed an application to provide detailed statistical analysis of user data consumption which included the data consumed on YouTube, Chrome, etc.</li>
-            <li>Utilized multithreading concepts to optimize code, resulting in a significant reduction of execution time by 73%, thereby improving overall system efficiency and performance.</li>
-            <li>Led a team of 4 in optimizing the semantic mapping of data to specific categories, leading to a notable 23% enhancement in accuracy and efficiency, thereby facilitating precise data analysis and decision-making processes.</li>
-          </ul>
-        </div>
-        <div class="experience-item">
-          <div class="exp-icon"><img src="./assets/logos/pccoe.png" alt="PCCOE"></div>
-          <h3>PCCOE, Pune</h3>
-          <p class="position">Teaching Assistant</p>
-          <p class="date">August 2023 - November 2023</p>
-          <ul class="experience-highlights">
-            <li>Guided freshmen through the principles of C/C++ programming, providing hands-on instruction during lab sessions to reinforce core concepts.</li>
-            <li>Taught fundamental data structures such as arrays, linked lists, stacks, and queues, along with key algorithms including searching and sorting, fostering a strong foundational understanding.</li>
-          </ul>
-        </div>
-        <div class="experience-item">
-          <div class="exp-icon"><img src="./assets/logos/persistent.png" alt="Persistent Systems"></div>
-          <h3>Persistent Systems, Pune</h3>
-          <p class="position">Martian Internship Program</p>
-          <p class="date">June 2023 - August 2023</p>
-          <ul class="experience-highlights">
-            <li>Received comprehensive training in key software skills, including Database Management Systems (DBMS), Data Structures and Algorithms, Object-Oriented Programming (OOP), Linux Operating System, and Python.</li>
-            <li>Gained hands-on experience by applying acquired skills in software development.</li>
-          </ul>
-        </div>
-        <div class="experience-item">
-          <div class="exp-icon"><img src="./assets/logos/phn.png" alt="PHN Technology"></div>
-          <h3>PHN Technology, Pune</h3>
-          <p class="position">Machine Learning & Data Science Intern</p>
-          <p class="date">April 2023 - June 2023</p>
-          <ul class="experience-highlights">
-            <li>Developed and trained ML models for practical problem-solving — data cleaning, EDA, and model optimization.</li>
-            <li>Transformed raw data into actionable insights for data-driven decision-making.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== SKILLS ===== -->
-    <section id="skills" class="skills-section">
-      <div class="container">
-        <div class="skills-label">Skills & Tools</div>
-
-        <!-- Marquee rows -->
-        <div class="marquee-wrap">
-          <div class="marquee-row">
-            <div class="marquee-track">
-              <span class="m-pill">Python</span><span class="m-pill">PyTorch</span><span class="m-pill">LangChain</span><span class="m-pill">Docker</span><span class="m-pill">OpenShift</span><span class="m-pill">PostgreSQL</span><span class="m-pill">Flask</span><span class="m-pill">MongoDB</span><span class="m-pill">Kubernetes</span><span class="m-pill">Git</span><span class="m-pill">Linux</span><span class="m-pill">Google ADK</span><span class="m-pill">MCP</span><span class="m-pill">RAG</span>
-              <span class="m-pill">Python</span><span class="m-pill">PyTorch</span><span class="m-pill">LangChain</span><span class="m-pill">Docker</span><span class="m-pill">OpenShift</span><span class="m-pill">PostgreSQL</span><span class="m-pill">Flask</span><span class="m-pill">MongoDB</span><span class="m-pill">Kubernetes</span><span class="m-pill">Git</span><span class="m-pill">Linux</span><span class="m-pill">Google ADK</span><span class="m-pill">MCP</span><span class="m-pill">RAG</span>
-            </div>
-          </div>
-          <div class="marquee-row marquee-reverse">
-            <div class="marquee-track">
-              <span class="m-pill">NLP</span><span class="m-pill">Scikit-learn</span><span class="m-pill">Pandas</span><span class="m-pill">NumPy</span><span class="m-pill">CI/CD</span><span class="m-pill">Podman</span><span class="m-pill">C/C++</span><span class="m-pill">SQL</span><span class="m-pill">REST APIs</span><span class="m-pill">Cursor</span><span class="m-pill">Claude Code</span><span class="m-pill">CrewAI</span><span class="m-pill">Prompt Engineering</span><span class="m-pill">Observability</span>
-              <span class="m-pill">NLP</span><span class="m-pill">Scikit-learn</span><span class="m-pill">Pandas</span><span class="m-pill">NumPy</span><span class="m-pill">CI/CD</span><span class="m-pill">Podman</span><span class="m-pill">C/C++</span><span class="m-pill">SQL</span><span class="m-pill">REST APIs</span><span class="m-pill">Cursor</span><span class="m-pill">Claude Code</span><span class="m-pill">CrewAI</span><span class="m-pill">Prompt Engineering</span><span class="m-pill">Observability</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="bento-grid">
-
-          <div class="bento-card bento-lg" data-accent="#a855f7">
-            <div class="bento-header">
-              <span class="bento-icon">🧠</span>
-              <h3>AI & Machine Learning</h3>
-            </div>
-            <p class="bento-desc">Core ML stack for research & production</p>
-            <div class="bento-pills">
-              <span>PyTorch</span><span>NLP</span><span>RAG</span><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span><span>Prompt Engineering</span><span>Statistical Analysis</span>
-            </div>
-          </div>
-
-          <div class="bento-card bento-md" data-accent="#3b82f6">
-            <div class="bento-header">
-              <span class="bento-icon">🤖</span>
-              <h3>Agentic AI</h3>
-            </div>
-            <p class="bento-desc">Building autonomous AI systems</p>
-            <div class="bento-pills">
-              <span>Google ADK</span><span>MCP</span><span>Context Engineering</span><span>LangChain</span><span>CrewAI</span><span>AI Orchestration</span>
-            </div>
-          </div>
-
-          <div class="bento-card bento-md" data-accent="#22d3ee">
-            <div class="bento-header">
-              <span class="bento-icon">⚙️</span>
-              <h3>Backend & Data</h3>
-            </div>
-            <p class="bento-desc">Server-side & storage</p>
-            <div class="bento-pills">
-              <span>Python</span><span>C/C++</span><span>SQL</span><span>REST APIs</span><span>Flask</span><span>MongoDB</span><span>PostgreSQL</span>
-            </div>
-          </div>
-
-          <div class="bento-card bento-lg" data-accent="#6366f1">
-            <div class="bento-header">
-              <span class="bento-icon">☁️</span>
-              <h3>Cloud & DevOps</h3>
-            </div>
-            <p class="bento-desc">Infrastructure, containers & delivery pipelines</p>
-            <div class="bento-pills">
-              <span>OpenShift</span><span>Docker</span><span>Kubernetes</span><span>Podman</span><span>CI/CD</span><span>Linux</span><span>Git</span>
-            </div>
-          </div>
-
-          <div class="bento-card bento-sm" data-accent="#c084fc">
-            <div class="bento-header">
-              <span class="bento-icon">🛠️</span>
-              <h3>Dev Tooling</h3>
-            </div>
-            <div class="bento-pills">
-              <span>Cursor</span><span>Claude Code</span><span>Postman</span><span>Observability</span><span>AI-Native Dev</span>
-            </div>
-          </div>
-
-          <div class="bento-card bento-sm" data-accent="#f59e0b">
-            <div class="bento-header">
-              <span class="bento-icon">📋</span>
-              <h3>Practices</h3>
-            </div>
-            <div class="bento-pills">
-              <span>Agile</span><span>ML Ops</span><span>Open Source</span><span>Code Review</span><span>Mentorship</span>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== PROJECTS ===== -->
-    <section id="products" class="projects-section">
-      <div class="container">
-        <div class="projects-label">Projects</div>
-
-        <!-- Featured Project -->
-        <a href="https://github.com/rajfirke/provena" target="_blank" rel="noopener noreferrer" class="project-featured">
-          <div class="featured-badge">Featured · Open Source</div>
-          <h3>Provena</h3>
-          <p class="featured-desc">Context governance for agentic AI — tamper-evident audit trails, provenance validation, EU AI Act compliance. 6 framework adapters, MCP server, PostgreSQL, policy engine.</p>
-          <div class="featured-stats">
-            <span>★ 14</span><span>⑂ 31</span><span>↓ 3k+/mo PyPI</span><span>30+ contributors</span>
-          </div>
-          <div class="featured-tech">
-            <span>Python</span><span>PostgreSQL</span><span>OpenTelemetry</span><span>MCP</span><span>LangChain</span><span>CrewAI</span><span>Google ADK</span>
-          </div>
-        </a>
-
-        <!-- Project Grid -->
-        <div class="projects-grid">
-
-          <a href="https://github.com/rajfirke/repo-time-machine" target="_blank" rel="noopener noreferrer" class="project-card">
-            <div class="project-card-top">
-              <span class="project-emoji">⏳</span>
-              <span class="project-arrow">↗</span>
-            </div>
-            <h4>Repo Time Machine</h4>
-            <p>Agentic RAG for codebases — ask questions answered by code, git history, issues & PRs. 100% local, free.</p>
-            <div class="project-tech"><span>Python</span><span>FAISS</span><span>Ollama</span><span>RAG</span></div>
-          </a>
-
-          <a href="https://github.com/rajfirke/GreenBench" target="_blank" rel="noopener noreferrer" class="project-card">
-            <div class="project-card-top">
-              <span class="project-emoji">🌱</span>
-              <span class="project-arrow">↗</span>
-            </div>
-            <h4>GreenBench</h4>
-            <p>Benchmarking energy efficiency and carbon footprint of open-source LLM inference on Apple Silicon.</p>
-            <div class="project-tech"><span>Python</span><span>LLM</span><span>Benchmarking</span></div>
-          </a>
-
-          <a href="https://github.com/rajfirke/Smart-India-Hackathon-2022" target="_blank" rel="noopener noreferrer" class="project-card">
-            <div class="project-card-top">
-              <span class="project-emoji">🏆</span>
-              <span class="project-arrow">↗</span>
-            </div>
-            <h4>SIH 2022 — Institute Ranking</h4>
-            <p>NLP web app mapping college syllabi to 33 ACM knowledge areas. National Top 5 at Smart India Hackathon.</p>
-            <div class="project-tech"><span>Python</span><span>NLP</span><span>Flask</span><span>MySQL</span></div>
-          </a>
-
-          <a href="https://github.com/rajfirke/Certificate_Generator" target="_blank" rel="noopener noreferrer" class="project-card">
-            <div class="project-card-top">
-              <span class="project-emoji">📜</span>
-              <span class="project-arrow">↗</span>
-            </div>
-            <h4>Certificate Generator</h4>
-            <p>Web app that reduced certificate creation time by 90% for college events. 4★ on GitHub.</p>
-            <div class="project-tech"><span>Python</span><span>Django</span><span>PIL</span></div>
-          </a>
-
-          <a href="https://github.com/rajfirke/crypto-volatility" target="_blank" rel="noopener noreferrer" class="project-card">
-            <div class="project-card-top">
-              <span class="project-emoji">📈</span>
-              <span class="project-arrow">↗</span>
-            </div>
-            <h4>Crypto Volatility Scanner</h4>
-            <p>Real-time 1-min candle volatility scanner for all Binance USDT spot pairs. Built for scalp trading.</p>
-            <div class="project-tech"><span>JavaScript</span><span>Binance API</span><span>WebSocket</span></div>
-          </a>
-
-          <a href="https://github.com/rajfirke/ml-projects" target="_blank" rel="noopener noreferrer" class="project-card">
-            <div class="project-card-top">
-              <span class="project-emoji">🤖</span>
-              <span class="project-arrow">↗</span>
-            </div>
-            <h4>ML Projects Collection</h4>
-            <p>House price prediction, news classification, sentiment analysis, NLP foundations, PDF summarization.</p>
-            <div class="project-tech"><span>Python</span><span>Scikit-learn</span><span>NLP</span><span>Pandas</span></div>
-          </a>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== RESEARCH ===== -->
-    <section id="research" class="research-section">
-      <div class="container">
-        <div class="research-label">Research & Innovation</div>
-
-        <div class="research-grid">
-
-          <!-- Publications -->
-          <div class="research-col">
-            <h3 class="research-col-title">📄 Publications</h3>
-
-            <div class="pub-card pub-accepted">
-              <div class="pub-badge badge-accepted">Accepted — EMNLP 2026</div>
-              <h4>The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs</h4>
-              <p class="pub-venue">EMNLP 2026 Main Conference · Meta review: 4.5</p>
-              <a href="https://openreview.net/forum?id=ZvmbcLtfc1" target="_blank" rel="noopener noreferrer" class="pub-link">OpenReview ↗</a>
-            </div>
-
-            <div class="pub-card pub-accepted">
-              <div class="pub-badge badge-accepted">Accepted — EMNLP 2026</div>
-              <h4>When Does Reasoning Age? Survival Analysis of Step-Level Error Hazard in LLM Chains</h4>
-              <p class="pub-venue">EMNLP 2026 Main Conference · Meta review: 4.0</p>
-              <a href="https://openreview.net/forum?id=5j72nGCbGO" target="_blank" rel="noopener noreferrer" class="pub-link">OpenReview ↗</a>
-              <a href="https://github.com/rajfirke/survival-llm-reasoning" target="_blank" rel="noopener noreferrer" class="pub-link">GitHub ↗</a>
-            </div>
-
-            <div class="pub-card pub-accepted">
-              <div class="pub-badge badge-accepted">Accepted — ICCUBEA 2026</div>
-              <h4>GreenBench: Benchmarking Energy Efficiency and Carbon Footprint of Open-Source LLM Inference on Apple Silicon</h4>
-              <p class="pub-venue">ICCUBEA 2026 (IEEE Xplore) · Pre-print on arXiv</p>
-              <a href="https://arxiv.org/abs/2608.28667" target="_blank" rel="noopener noreferrer" class="pub-link">arXiv ↗</a>
-              <a href="https://github.com/rajfirke/GreenBench" target="_blank" rel="noopener noreferrer" class="pub-link">GitHub ↗</a>
-            </div>
-
-            <div class="pub-card pub-published">
-              <div class="pub-badge badge-published">Published</div>
-              <h4>A Survey on Advanced Recommendation Systems: Content-Based Filtering, Collaborative Filtering, Hybrid and Opinion Mining Approaches</h4>
-              <p class="pub-venue">ICTIS 2025 (Springer, Scopus) · Thailand</p>
-              <a href="https://link.springer.com/chapter/10.1007/978-981-96-8399-4_46" target="_blank" rel="noopener noreferrer" class="pub-link">Springer ↗</a>
-            </div>
-
-            <div class="pub-card pub-published">
-              <div class="pub-badge badge-published">Published</div>
-              <h4>Proposed Model of Hindi Book Review Sentiment Analysis</h4>
-              <p class="pub-venue">IJERT 2023 · 500+ downloads</p>
-              <a href="https://www.ijert.org/proposed-model-of-hindi-book-review-sentiment-analysis" target="_blank" rel="noopener noreferrer" class="pub-link">IJERT ↗</a>
-            </div>
-
-          </div>
-
-          <!-- Patents & Achievements -->
-          <div class="research-col">
-            <h3 class="research-col-title">🏛️ Patents</h3>
-
-            <div class="patent-card patent-granted">
-              <div class="pub-badge badge-granted">Granted</div>
-              <h4>System and Method for Utilizing Digital Footprints of a User to Generate Conversational AI Thereof</h4>
-              <p class="patent-meta">#202421048008 · 20-year term from June 2024</p>
-              <a href="https://drive.google.com/file/d/1ToDzwKZUVy8J7sBPwFdXaz-iX_buK1g-/view" target="_blank" rel="noopener noreferrer" class="pub-link">View Patent ↗</a>
-            </div>
-
-            <div class="patent-card patent-filed">
-              <div class="pub-badge badge-filed">Filed · Published · Under Review</div>
-              <h4>Virtual Mind and Virtual Leader-Oriented Recommendation System</h4>
-              <p class="patent-meta">#202521025963 · Under review for grant</p>
-            </div>
-
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== OPEN SOURCE ===== -->
-    <section id="opensource" class="opensource-section">
-      <div class="container">
-        <div class="os-label">Open Source</div>
-
-        <div class="os-cards">
-          <a href="https://github.com/rajfirke/provena" target="_blank" rel="noopener noreferrer" class="os-card">
-            <div class="os-card-top">
-              <h4>Provena</h4>
-              <span class="os-role os-maintainer">Maintainer</span>
-            </div>
-            <p>Context governance for agentic AI. Tamper-evident audit trails, provenance validation, EU AI Act compliance. 6 framework adapters, MCP server, PostgreSQL.</p>
-            <div class="os-tags">
-              <span>Python</span><span>Agentic AI</span><span>EU AI Act</span><span>OpenTelemetry</span><span>MCP</span><span>30+ contributors</span><span>3k+ PyPI/mo</span>
-            </div>
-          </a>
-
-          <a href="https://github.com/pytorch/pytorch" target="_blank" rel="noopener noreferrer" class="os-card">
-            <div class="os-card-top">
-              <h4>PyTorch</h4>
-              <span class="os-role">Active Contributor · 25 PRs</span>
-            </div>
-            <p>Input validation, numerical stability fixes, optimizer improvements, API enhancements, and autograd subgradient work across the core framework.</p>
-            <div class="os-tags">
-              <span>Input Validation</span><span>Numerical Stability</span><span>Optimizers</span><span>Autograd</span><span>C++</span><span>Python</span>
-            </div>
-          </a>
-
-          <a href="https://github.com/vllm-project/vllm" target="_blank" rel="noopener noreferrer" class="os-card">
-            <div class="os-card-top">
-              <h4>vLLM</h4>
-              <span class="os-role">Contributor</span>
-            </div>
-            <p>Responses API namespace tools support for harmony/GPT-OSS models. YAML config bugfixes for the high-throughput LLM serving engine.</p>
-            <div class="os-tags">
-              <span>LLM Inference</span><span>Responses API</span><span>YAML Config</span><span>Python</span>
-            </div>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== EDUCATION ===== -->
-    <section id="edu" class="education-section">
-      <div class="container">
-        <div class="edu-label">Education</div>
-
-        <!-- Education cards in a row -->
-        <div class="edu-cards-row">
-          <div class="edu-station-card">
-            <h4>10th · CBSE</h4>
-            <p>St. Joseph's Convent Sr. Sec. School, Jalgaon</p>
-            <span class="edu-tag">82%</span>
-          </div>
-          <div class="edu-arrow">→</div>
-          <div class="edu-station-card">
-            <h4>12th · HSC · PCM</h4>
-            <p>Swami Vivekanand Jr College, Jalgaon</p>
-            <span class="edu-tag">State Board</span>
-            <span class="edu-tag">MHCET: 98.34 %ile</span>
-          </div>
-          <div class="edu-arrow">→</div>
-          <div class="edu-station-card">
-            <h4>B.Tech, Computer Engineering</h4>
-            <p>PCCOE — Pimpri Chinchwad College of Engineering, Pune</p>
-            <span class="edu-tag">CGPA: 8.94/10</span>
-            <span class="edu-tag">Tier 2 College, India</span>
-          </div>
-        </div>
+  
 
 
-      </div>
-    </section>
 
-    <!-- ===== CERTIFICATES ===== -->
-    <section id="faqs" class="container faqs-section">
-      <div class="custom-header">
-        <h1>Certificates</h1>
-      </div>
 
-      <details>
-        <summary>Google Data Analytics</summary>
-        <ul class="uloutside">
-          <li>I hold the Google Data Analytics Certificate, having completed eight hands-on courses by Google.</li>
-          <li>Skills gained: Data Aggregation, Data Cleaning, Data Ethics, Data Visualization, Spreadsheets, SQL, Structured Thinking</li>
-          <li>Certificate: <a href="https://www.credly.com/badges/f0a8e38a-2058-4324-bd68-45f2d5c4f28d/print" target="_blank" rel="noopener noreferrer">View</a></li>
-        </ul>
-      </details>
 
-      <details>
-        <summary>AWS Academy Cloud Foundations</summary>
-        <ul class="uloutside">
-          <li>Cloud computing and AWS basics: service models, deployment models, serverless computing.</li>
-          <li>Understanding AWS services: storage, compute, databases, and networking.</li>
-          <li>Certificate: <a href="https://www.credly.com/badges/2b3dde91-424b-4869-93e3-060979d52d9d/print" target="_blank" rel="noopener noreferrer">View</a></li>
-        </ul>
-      </details>
 
-      <details>
-        <summary>AWS Academy Machine Learning Foundations</summary>
-        <ul class="uloutside">
-          <li>ML fundamentals on AWS, building upon cloud computing knowledge.</li>
-          <li>Skills: AI/ML, AWS Cloud Computing, ML Foundations</li>
-          <li>Certificate: <a href="https://www.credly.com/badges/f943e41d-3a96-491e-b0ba-83bfcbbeb170/print" target="_blank" rel="noopener noreferrer">View</a></li>
-        </ul>
-      </details>
 
-      <details>
-        <summary>Advanced C and C++ — IIT Bombay</summary>
-        <ul class="uloutside">
-          <li>In-depth understanding of pointers, memory management, data structures, and OOP principles.</li>
-          <li>Mastery of advanced C++ features: operator overloading, inheritance, polymorphism, templates.</li>
-        </ul>
-      </details>
 
-      <details>
-        <summary>Agentic AI Planning and Reasoning Design Patterns — LinkedIn</summary>
-        <ul class="uloutside">
-          <li>Agentic AI design patterns, planning strategies, and reasoning frameworks for building autonomous AI systems.</li>
-          <li>Certificate: <a href="https://www.linkedin.com/learning/certificates/f351d8392ae14aee2df5d13db448bfd629e27695709b30252f63c384f3d9ae69" target="_blank" rel="noopener noreferrer">View</a></li>
-        </ul>
-      </details>
 
-      <details>
-        <summary>Red Hat OpenShift Administration I — Red Hat</summary>
-        <ul class="uloutside">
-          <li>Operating a production OpenShift cluster: deployment, scaling, networking, storage, and troubleshooting.</li>
-          <li>Certificate: <a href="https://www.credly.com/badges/f7a1a3ee-aaad-42c4-bf28-aa56f9c7c250/public_url" target="_blank" rel="noopener noreferrer">View</a></li>
-        </ul>
-      </details>
 
-      <details>
-        <summary>Elements of AI — MinnaLearn</summary>
-        <ul class="uloutside">
-          <li>Fundamentals of artificial intelligence: machine learning, neural networks, and AI in society.</li>
-          <li>Certificate: <a href="https://certificates.mooc.fi/validate/ftlaxofg3ev" target="_blank" rel="noopener noreferrer">View</a></li>
-        </ul>
-      </details>
-    </section>
 
-    <!-- Terminal Modal -->
-    <div id="terminal-modal" class="terminal-overlay" role="dialog" aria-modal="true" aria-labelledby="terminal-title" aria-hidden="true" inert>
-      <div class="terminal-window">
-        <div class="terminal-bar">
-          <div class="terminal-dots">
-            <button type="button" class="dot red" id="terminal-close" aria-label="Close terminal" title="Close"></button>
-            <span class="dot yellow dot-disabled"></span>
-            <span class="dot green dot-disabled"></span>
-          </div>
-          <span class="terminal-title" id="terminal-title">raj@firke ~ %</span>
-        </div>
-        <div class="terminal-body" id="terminal-body">
-          <div class="terminal-prompt">$ whoami</div>
-          <div id="terminal-output"></div>
-          <span class="terminal-cursor">█</span>
-        </div>
-      </div>
-    </div>
-  </main>
+<span class="js-widget-page d-none"></span>
 
-  <!-- ===== FOOTER ===== -->
-  <footer class="site-footer">
+
+
+
+  
+
+
+
+
+
+
+
+  
+  
+  
+
+  
+
+  
+
+  
+
+  
+    
+    
+  
+
+  
+
+  
+  
+
+  
+  
+  
+
+  
+  
+  
+  
+  
+
+  
+  
+
+  <section id="about" class="home-section wg-about   " style="padding: 35px 0 5px 0;" >
     <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <h3 class="gradient-text">Raj Firke</h3>
-          <p>I am a Software Engineer (AI) at Red Hat. I work on LLM evaluation and chain-of-thought monitoring.</p>
-        </div>
-        <div class="footer-links">
-          <h4>Navigate</h4>
-          <a href="./" data-route="" data-section="home">Introduction</a>
-          <a href="aboutme" data-route="aboutme" data-section="about">About</a>
-          <a href="experience" data-route="experience" data-section="expid">Experience</a>
-          <a href="skills" data-route="skills" data-section="skills">Skills</a>
-          <a href="projects" data-route="projects" data-section="products">Projects</a>
-          <a href="research" data-route="research" data-section="research">Research</a>
-        </div>
-        <div class="footer-links">
-          <h4>More</h4>
-          <a href="opensource" data-route="opensource" data-section="opensource">Open Source</a>
-          <a href="education" data-route="education" data-section="edu">Education</a>
-          <a href="certificates" data-route="certificates" data-section="faqs">Certificates</a>
-          <a href="https://github.com/rajfirke" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="https://linkedin.com/in/raj-firke" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        </div>
-        <div class="footer-links">
-          <h4>Connect</h4>
-          <a href="mailto:rajfirke23@gmail.com">rajfirke23@gmail.com</a>
-          <a href="https://linkedin.com/in/raj-firke" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="https://github.com/rajfirke/provena" target="_blank" rel="noopener noreferrer">Provena</a>
-          <a href="https://github.com/rajfirke" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
-        </div>
+<div class="row">
+  <div class="col-12 col-lg-4">
+    <div id="profile">
+      <img class="portrait" id="profile-avatar" src="img/raj-firke.jpg" alt="Raj Firke" style="object-fit: cover; width: 250px; height: 250px;">
+      <div class="portrait-title">
+        <h2>Raj Firke</h2>
+        <h3>Associate Software Engineer</h3>
+        <h3><span><a href="https://www.redhat.com/">Red Hat</a>, Pune, India</span></h3>
       </div>
-      <div class="footer-bottom">
-        <p>&copy; <span id="copyright-year"></span> Raj Firke · Pune, India</p>
-        <a href="./" data-route="" data-section="home" class="back-to-top">Back to top ↑</a>
+      <ul class="network-icon">
+        <li>
+          <a href="mailto:rajfirke23@gmail.com" aria-label="Email">
+            <i class="fas fa-envelope big-icon"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/rajfirke" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="fab fa-github big-icon"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://scholar.google.com/citations?user=PrFeOQgAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="Google Scholar">
+            <i class="ai ai-google-scholar big-icon"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://linkedin.com/in/raj-firke" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fab fa-linkedin big-icon"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://medium.com/@rajfirke23" target="_blank" rel="noopener" aria-label="Medium">
+            <i class="fab fa-medium big-icon"></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="col-12 col-lg-8">
+    <h1>Biography</h1>
+    <p>I am an Associate Software Engineer on the Attachment Diagnostics team at <a href="https://www.redhat.com/">Red Hat</a>, based in Pune, India. I work on AI-enabled diagnostic and support systems, and have led multiple projects, including Diagnostics MCP and the Diagnostics Agent. I also led the development of Automated Support Assistant (ASA), a customer-facing support automation system integrated into live support workflows and used by thousands of customers daily.</p><p>Alongside engineering, I actively conduct research in AI safety and reliability. I am interested in whether AI systems behave as intended, how they fail, and whether we can reliably detect and measure those failures. My recent work focuses on LLM evaluation and the reliability of multi-step reasoning. Two of my first-author papers at the <strong>EMNLP 2026 Main Conference</strong> explore these questions: one examines benchmark dependence among top-performing LLMs, while the other studies how the risk of error changes across a reasoning chain. I also co-authored GreenBench, a benchmark measuring the energy consumption and carbon footprint of open-source LLM inference on Apple Silicon, accepted at <strong>ICCUBEA 2026</strong>.</p><p>I maintain <a href="https://github.com/rajfirke/provena" target="_blank" rel="noopener noreferrer">Provena</a>, an open-source context-governance library for agentic AI, and contribute to <a href="https://github.com/pytorch/pytorch" target="_blank" rel="noopener noreferrer">PyTorch</a> and <a href="https://github.com/vllm-project/vllm" target="_blank" rel="noopener noreferrer">vLLM</a>. During my undergraduate studies at PCCOE, Pune, I worked as a teaching assistant and served on the core team of the ACM student chapter. Since graduating, I have mentored students on their final-year projects and research for two years and have also served as an evaluator for student projects. My undergraduate capstone, Digital Brain, was developed in collaboration with BrainChain. I led backend development for a four-person team, building a system that used NLP and machine learning to categorise users' digital activity into a visual mind map. The project later resulted in a granted Indian patent.</p><p>I enjoy working at the intersection of building AI agents and evaluating their behaviour. I am particularly drawn to questions that emerge from real-world deployments: why systems fail, under what conditions they become unreliable, and what evidence can help us distinguish genuinely sound reasoning from convincing but incorrect outputs. Ultimately, I want to help build AI systems whose capabilities are matched by rigorous ways to understand, measure, and improve their reliability.</p>
+
+    <h1>Ongoing Projects</h1>
+    <ul class="ul-interests">
+          <li><strong>Reasoning-chain failure analysis</strong>: studying how reasoning chains fail at scale.</li>
+          <li><strong>Provena</strong>: context governance for agentic AI, with audit trails and provenance validation.</li>
+          <li><strong>PyTorch and vLLM</strong>: upstream fixes in core framework and serving code.</li>
+    </ul>
+
+    <h3>News</h3>
+<div class="news-panel">
+  <div class="news-scroll" data-visible-rows="10" tabindex="0" role="region" aria-label="News; scroll for older updates">
+    <table>
+<tbody>
+<tr>
+<td>Reviewer for the <strong>SAFE Workshop at AAAI 2027</strong>.</td>
+<td>Nov 2026</td>
+</tr>
+<tr>
+<td>Accepted for an oral presentation at the <strong>EMNLP 2026 Main Conference</strong> (notified 20 August 2026): <a href="https://openreview.net/forum?id=ZvmbcLtfc1">The Correlation Mirage</a>. Published 21 October 2026, presented 24 October 2026.</td>
+<td>Oct 2026</td>
+</tr>
+<tr>
+<td>Accepted for an oral presentation at the <strong>EMNLP 2026 Main Conference</strong> (notified 20 August 2026): <a href="https://openreview.net/forum?id=5j72nGCbGO">When Does Reasoning Age?</a>. Published 21 October 2026, presented 25 October 2026.</td>
+<td>Oct 2026</td>
+</tr>
+<tr>
+<td>GreenBench presented at <strong>ICCUBEA 2026</strong> in Pune (IEEE Xplore). Preprint on <a href="https://arxiv.org/abs/2608.28667">arXiv</a>.</td>
+<td>Aug 2026</td>
+</tr>
+<tr>
+<td>Survey on advanced recommendation systems published in the <a href="https://link.springer.com/chapter/10.1007/978-981-96-8399-4_46">ICTIS 2025</a> proceedings (Springer, Scopus).</td>
+<td>Jan 2026</td>
+</tr>
+<tr>
+<td>Patent granted for <em>System and Method for Utilizing Digital Footprints of a User to Generate Conversational AI</em> (IN Patent 575,881).</td>
+<td>Dec 2025</td>
+</tr>
+<tr>
+<td>Filed <em>Recommendation and Intent Reconciliation in a Virtual Leader Framework</em>, now under examination.</td>
+<td>Mar 2025</td>
+</tr>
+<tr>
+<td>Converted from apprentice to Associate Software Engineer at <strong>Red Hat</strong>.</td>
+<td>Dec 2024</td>
+</tr>
+<tr>
+<td>Joined <strong>Red Hat</strong>, Pune, as an apprentice.</td>
+<td>Jun 2024</td>
+</tr>
+<tr>
+<td>Filed patent <em>System and Method for Utilizing Digital Footprints of a User to Generate Conversational AI</em>.</td>
+<td>Jun 2024</td>
+</tr>
+<tr>
+<td>Teaching Assistant at PCCOE, guiding first-year students through C/C++ and data structures.</td>
+<td>Aug 2023</td>
+</tr>
+<tr>
+<td>Hindi book-review sentiment analysis published in <a href="https://www.ijert.org/proposed-model-of-hindi-book-review-sentiment-analysis">IJERT</a>.</td>
+<td>Jan 2023</td>
+</tr>
+<tr>
+<td>Top 5 finalist in India at <strong>Smart India Hackathon 2022</strong> with a syllabus-ranking web app.</td>
+<td>Aug 2022</td>
+</tr>
+</tbody>
+</table>
+  </div>
+  <p class="news-scroll-hint">Scroll for older news.</p>
+</div>
+
+    <div class="row">
+      <div class="col-md-5">
+        <h3>Interests</h3>
+        <ul class="ul-interests">
+          <li>LLM evaluation</li>
+          <li>Chain-of-thought monitoring</li>
+          <li>Agentic systems in production</li>
+          <li>LLM inference efficiency</li>
+          <li>AI safety</li>
+        </ul>
+      </div>
+      <div class="col-md-7">
+        <h3>Education</h3>
+        <ul class="ul-edu fa-ul">
+          <li>
+            <i class="fa-li fas fa-graduation-cap"></i>
+            <div class="description">
+              <p class="course">B.Tech, Computer Engineering</p>
+              <p class="institution">Pimpri Chinchwad College of Engineering (PCCOE), Pune. CGPA 8.94/10.</p>
+            </div>
+          </li>
+          <li>
+            <i class="fa-li fas fa-graduation-cap"></i>
+            <div class="description">
+              <p class="course">12th, HSC (PCM)</p>
+              <p class="institution">Swami Vivekanand Junior College, Jalgaon. State board, MHCET 98.34 percentile.</p>
+            </div>
+          </li>
+          <li>
+            <i class="fa-li fas fa-graduation-cap"></i>
+            <div class="description">
+              <p class="course">10th, CBSE</p>
+              <p class="institution">St. Joseph's Convent Senior Secondary School, Jalgaon. 82%.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="col-12">
+        <h3>Teaching and Service</h3>
+        <ul class="ul-interests">
+          <li>Teaching Assistant, PCCOE (Aug – Nov 2023): C/C++ labs, arrays, linked lists, stacks, queues, searching and sorting.</li>
+          <li>PCCOE ACM Student Chapter: Co-Webmaster and Management Head (second year), and Co-Secretary (third year).</li>
+          <li>Mentoring students who are starting work on LLM evaluation and agents.</li>
+          <li>Reviewer for the SAFE Workshop at AAAI 2027.</li>
+        </ul>
       </div>
     </div>
-  </footer>
 
-  <!-- Terminal typewriter -->
-  <script>
-    (() => {
-      const lines = [
-        { text: "Raj Firke", cls: "t-name" },
-        { text: "Half Engineer, Half Researcher.", cls: "t-quote" },
-        { text: "" },
-        { text: "SWE-AI @ Red Hat · Patent Holder · 2x EMNLP First Author" },
-        { text: "" },
-        { text: "— tl;dr", cls: "t-role" },
-        { text: "I am an engineer at Red Hat. I work on when scores and traces stop being trustworthy. I belong in the overlap of shipping agents and measuring them." },
-        { text: "" },
-        { text: "— numbers", cls: "t-role" },
-        { text: "5 publications · 2 patents · 25 PyTorch PRs · 30+ Provena contributors · 3k+ PyPI/mo" },
-        { text: "" },
-        { text: "— currently", cls: "t-role" },
-        { text: "→ Owning project that surfaced to thousands of customers daily" },
-        { text: "→ studying how reasoning chains fail at scale" },
-        { text: "→ maintaining Provena — context governance for agentic AI" },
-        { text: "→ contributing to PyTorch & vLLM" },
-        { text: "" },
-        { text: "— reach me", cls: "t-role" },
-        { text: "→ rajfirke23@gmail.com", cls: "t-link" },
-        { text: "→ github.com/rajfirke", cls: "t-link" },
-        { text: "→ linkedin.com/in/raj-firke", cls: "t-link" },
-      ];
+  </div>
+</div>
+    </div>
+  </section>
 
-      let activeSession = 0;
+  
+  
+  
 
-      function typeLines() {
-        const session = ++activeSession;
-        const output = document.getElementById("terminal-output");
-        if (!output) return;
-        output.innerHTML = "";
-        let lineIdx = 0;
+  
 
-        function nextLine() {
-          if (session !== activeSession) return;
-          if (lineIdx >= lines.length) return;
-          const line = lines[lineIdx];
-          const el = document.createElement("div");
-          el.className = "t-line " + (line.cls || "");
+  
 
-          if (!line.text) {
-            el.innerHTML = "&nbsp;";
-            output.appendChild(el);
-            lineIdx++;
-            setTimeout(nextLine, 25);
-            return;
-          }
+  
 
-          output.appendChild(el);
-          let charIdx = 0;
+  
+    
+    
+  
 
-          function typeChar() {
-            if (session !== activeSession) return;
-            if (charIdx < line.text.length) {
-              el.textContent += line.text[charIdx];
-              charIdx++;
-              setTimeout(typeChar, 5 + Math.random() * 4);
-            } else {
-              lineIdx++;
-              setTimeout(nextLine, 20);
-            }
-          }
-          typeChar();
+  
 
-          const body = document.getElementById("terminal-body");
-          if (body) body.scrollTop = body.scrollHeight;
-        }
-        nextLine();
-      }
+  
+  
 
-      const observer = new MutationObserver(() => {
-        const modal = document.getElementById("terminal-modal");
-        if (modal && modal.classList.contains("open")) {
-          setTimeout(typeLines, 400);
-        }
-        if (modal && !modal.classList.contains("open")) {
-          activeSession++;
-        }
-      });
+  
+  
+  
 
-      const modal = document.getElementById("terminal-modal");
-      if (modal) observer.observe(modal, { attributes: true, attributeFilter: ["class"] });
+  
+  
+  
+  
+  
 
-    })();
-  </script>
+  
+  
 
-  <!-- Preloader → loaded state -->
-  <script>
-    (() => {
-      function reveal() {
-        if (document.documentElement.hasAttribute("data-loaded")) return;
-        document.documentElement.setAttribute("data-loaded", "");
-        setTimeout(() => {
-          const pre = document.querySelector(".preloader");
-          if (pre) pre.remove();
-        }, 800);
-      }
-      document.fonts.ready.then(reveal);
-      setTimeout(reveal, 2500);
-    })();
-  </script>
+  <section id="proj" class="home-section wg-pages   " style="padding: 25px 0 10px 0;" >
+    <div class="container">
+<div class="row">
+  <div class="col-12 col-lg-4 section-heading">
+    <h1>Publications</h1>
+  </div>
+  <div class="col-12 col-lg-8">
+    
+<div class="pub-list-item" style="margin-bottom: 1rem">
+  <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
+  <span class="article-metadata li-cite-author">
+  <span><strong>Raj Firke</strong></span>, <span>Rajeswari Kannan</span>
+  </span>
+  (2026).
+  <a href="https://openreview.net/forum?id=ZvmbcLtfc1">The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs</a>.
+  <strong>EMNLP 2026 Main Conference</strong> (oral presentation). Meta review 4.5.
+  <p>
+    <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://openreview.net/forum?id=ZvmbcLtfc1" target="_blank" rel="noopener">paper</a>
+</p>
+</div>
+<div class="pub-list-item" style="margin-bottom: 1rem">
+  <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
+  <span class="article-metadata li-cite-author">
+  <span><strong>Raj Firke</strong></span>, <span>Rajeswari Kannan</span>
+  </span>
+  (2026).
+  <a href="https://openreview.net/forum?id=5j72nGCbGO">When Does Reasoning Age? Survival Analysis of Step-Level Error Hazard in LLM Chains</a>.
+  <strong>EMNLP 2026 Main Conference</strong> (oral presentation). Meta review 4.0.
+  <p>
+    <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://openreview.net/forum?id=5j72nGCbGO" target="_blank" rel="noopener">paper</a>
+    <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://github.com/rajfirke/survival-llm-reasoning" target="_blank" rel="noopener">code</a>
+</p>
+</div>
+<div class="pub-list-item" style="margin-bottom: 1rem">
+  <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
+  <span class="article-metadata li-cite-author">
+  <span>Rajeswari Kannan</span>, <span><strong>Raj Firke</strong></span>, <span>Shreya Bengle</span>, <span>Srushti Deshmukh</span>
+  </span>
+  (2026).
+  <a href="https://arxiv.org/abs/2608.28667">GreenBench: Benchmarking Energy Efficiency and Carbon Footprint of Open-Source LLM Inference on Apple Silicon</a>.
+  <strong>ICCUBEA 2026</strong> (IEEE Xplore). Preprint on arXiv.
+  <p>
+    <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://arxiv.org/abs/2608.28667" target="_blank" rel="noopener">arXiv</a>
+    <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://github.com/rajfirke/GreenBench" target="_blank" rel="noopener">code</a>
+</p>
+</div>
+<div class="pub-list-item" style="margin-bottom: 1rem">
+  <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
+  <span class="article-metadata li-cite-author">
+  <span>Ashwini Matange</span>, <span>Wafiya Mulla</span>, <span>Sakshi Rane</span>, <span>Unnati Vaidya</span>, <span>Pranav Utage</span>, <span><strong>Raj Firke</strong></span>, <span>Dipesh Walte</span>
+  </span>
+  (2025).
+  <a href="https://link.springer.com/chapter/10.1007/978-981-96-8399-4_46">A Survey on Advanced Recommendation Systems: Content-Based Filtering, Collaborative Filtering, Hybrid and Opinion Mining Approaches</a>.
+  <strong>ICTIS 2025</strong> (Springer, Scopus), Thailand.
+  <p>
+    <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://link.springer.com/chapter/10.1007/978-981-96-8399-4_46" target="_blank" rel="noopener">Springer</a>
+</p>
+</div>
+<div class="pub-list-item" style="margin-bottom: 1rem">
+  <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
+  <span class="article-metadata li-cite-author">
+  <span><strong>Raj Firke</strong></span>, <span>Archana Kadam</span>
+  </span>
+  (2023).
+  <a href="https://www.ijert.org/proposed-model-of-hindi-book-review-sentiment-analysis">Proposed Model of Hindi Book Review Sentiment Analysis</a>.
+  <strong>IJERT</strong>.
+  <p>
+    <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://www.ijert.org/proposed-model-of-hindi-book-review-sentiment-analysis" target="_blank" rel="noopener">IJERT</a>
+</p>
+</div>
+    <h3>Patents</h3>
+    
+<div class="pub-list-item" style="margin-bottom: 1rem">
+  <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
+  <span class="article-metadata li-cite-author">
+  
+  </span>
+  (2025).
+  <a href="https://drive.google.com/file/d/1ToDzwKZUVy8J7sBPwFdXaz-iX_buK1g-/view">System and Method for Utilizing Digital Footprints of a User to Generate Conversational AI Thereof</a>.
+  <strong>Granted</strong> 16 December 2025 as IN Patent 575,881. Application #202421048008, filed 22 June 2024.
+  <p>
+    <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://drive.google.com/file/d/1ToDzwKZUVy8J7sBPwFdXaz-iX_buK1g-/view" target="_blank" rel="noopener">patent</a>
+</p>
+</div>
+<div class="pub-list-item" style="margin-bottom: 1rem">
+  <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
+  <span class="article-metadata li-cite-author">
+  
+  </span>
+  (2025).
+  Recommendation and Intent Reconciliation in a Virtual Leader Framework.
+  <strong>Filed and published</strong>, under examination. Application #202521025963, filed March 2025.
+  <p>
+</p>
+</div>
+  </div>
+</div>
+    </div>
+  </section>
 
-  <!-- Lenis smooth scroll (desktop only, touch devices use native scroll) -->
-  <script src="https://unpkg.com/lenis@1.3.27/dist/lenis.min.js"></script>
-  <script>
-    (() => {
-      if (typeof Lenis === "undefined") return;
-      const isTouchOnly = window.matchMedia("(hover: none) and (pointer: coarse)").matches;
-      if (isTouchOnly) return;
+  
+  
+  
 
-      const lenis = new Lenis({
-        duration: 1.2,
-        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-        smoothWheel: true,
-        smoothTouch: false,
-      });
-      window.__lenis = lenis;
+  
 
-      document.documentElement.classList.add("lenis-active");
+  
 
-      document.querySelectorAll('a[href^="#"]').forEach((a) => {
-        a.addEventListener("click", (e) => {
-          const href = a.getAttribute("href");
-          if (href === "#") return;
-          const target = document.querySelector(href);
-          if (target) {
-            e.preventDefault();
-            lenis.scrollTo(target, { offset: -20 });
-          }
-        });
-      });
+  
 
-      function raf(time) {
-        lenis.raf(time);
-        requestAnimationFrame(raf);
-      }
-      requestAnimationFrame(raf);
-    })();
-  </script>
+  
+    
+    
+  
 
-  <script src="./js/navigation.js"></script>
-  <script src="./js/main.js"></script>
+  
 
-  <!-- G: Combo — Constellation + Aurora -->
-  <script>
-    (() => {
-      const canvas = document.getElementById("hero-galaxy");
-      if (!canvas) return;
-      const ctx = canvas.getContext("2d");
-      const dpr = window.devicePixelRatio || 1;
-      let w, h;
-      const mouse = { x: -9999, y: -9999 };
-      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      const narrow = window.matchMedia("(max-width: 768px)").matches;
-      const STAR_COUNT = narrow ? 90 : 250;
-      const CONNECT_DIST = narrow ? 96 : 120;
-      const SHOOTING_INTERVAL = 300;
-      const colors = ["#a855f7", "#3b82f6", "#22d3ee", "#818cf8", "#c084fc", "#ffffff", "#e0e7ff"];
+  
+  
 
-      function resize() {
-        const r = canvas.parentElement.getBoundingClientRect();
-        w = r.width; h = r.height;
-        canvas.width = w * dpr; canvas.height = h * dpr;
-        canvas.style.width = w + "px"; canvas.style.height = h + "px";
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      }
+  
+  
+  
 
-      class Star {
-        constructor() {
-          this.x = Math.random() * (w || 1400);
-          this.y = Math.random() * (h || 900);
-          this.vx = (Math.random() - 0.5) * 0.15;
-          this.vy = (Math.random() - 0.5) * 0.15;
-          this.r = Math.random() * 2 + 0.4;
-          this.color = colors[Math.floor(Math.random() * colors.length)];
-          this.phase = Math.random() * Math.PI * 2;
-          this.speed = Math.random() * 0.02 + 0.005;
-          this.baseAlpha = Math.random() * 0.5 + 0.2;
-        }
-        update(t) {
-          this.x += this.vx;
-          this.y += this.vy;
-          if (this.x < -5) this.x = w + 5;
-          if (this.x > w + 5) this.x = -5;
-          if (this.y < -5) this.y = h + 5;
-          if (this.y > h + 5) this.y = -5;
-          this.alpha = this.baseAlpha + Math.sin(t * this.speed + this.phase) * 0.3;
-          this.alpha = Math.max(0.05, Math.min(1, this.alpha));
-        }
-      }
+  
+  
+  
+  
+  
 
-      const shootingStars = [];
-      class ShootingStar {
-        constructor() {
-          this.x = Math.random() * w * 0.8;
-          this.y = Math.random() * h * 0.4;
-          const angle = Math.PI * 0.2 + Math.random() * 0.3;
-          const speed = 1 + Math.random() * 0.8;
-          this.vx = Math.cos(angle) * speed;
-          this.vy = Math.sin(angle) * speed;
-          this.life = 1;
-          this.decay = 0.005 + Math.random() * 0.002;
-          this.trail = [];
-          this.maxTrail = 55;
-        }
-        update() {
-          this.trail.unshift({ x: this.x, y: this.y, life: this.life });
-          if (this.trail.length > this.maxTrail) this.trail.pop();
-          this.x += this.vx;
-          this.y += this.vy;
-          this.life -= this.decay;
-        }
-        draw() {
-          for (let i = 0; i < this.trail.length; i++) {
-            const t = this.trail[i];
-            const a = t.life * (1 - i / this.trail.length) * 0.8;
-            const size = (1 - i / this.trail.length) * 2;
-            ctx.beginPath();
-            ctx.arc(t.x, t.y, size, 0, Math.PI * 2);
-            ctx.fillStyle = `rgba(255, 255, 255, ${a})`;
-            ctx.fill();
-          }
-        }
-      }
+  
+  
 
-      const stars = [];
-      function init() {
-        resize();
-        stars.length = 0;
-        for (let i = 0; i < STAR_COUNT; i++) stars.push(new Star());
-      }
+  <section id="accomplishments" class="home-section wg-accomplishments   " style="padding: 25px 0 10px 0;" >
+    <div class="container">
+<div class="row">
+  <div class="col-12 col-lg-4 section-heading">
+    <h1>Honors and Awards</h1>
+  </div>
+  <div class="col-12 col-lg-8">
+    <table>
+<thead>
+<tr>
+<th>Honor/Award Name and Granting Institution</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Top 5 finalist in India</strong>, Smart India Hackathon 2022 (AICTE problem statement)</td>
+<td>2022</td>
+</tr>
+<tr>
+<td><strong>ACM Outstanding Community Service Award</strong>, ACM India: PCCOE ACM Student Chapter (group award)</td>
+<td>2022</td>
+</tr>
+<tr>
+<td><strong>ACM Outstanding Chapter Activities Award</strong>, ACM India: PCCOE ACM Student Chapter (group award)</td>
+<td>2023</td>
+</tr>
+</tbody>
+</table>
+  </div>
+</div>
+    </div>
+  </section>
 
-      let t = 0;
-      let rafId = null;
-      let running = !reduceMotion;
+  
+  
+  
 
-      function draw() {
-        if (!running) {
-          rafId = null;
-          return;
-        }
-        t++;
-        ctx.clearRect(0, 0, w, h);
+  
 
-        // Stars
-        for (const s of stars) {
-          s.update(t);
-          ctx.globalAlpha = s.alpha;
-          ctx.fillStyle = s.color;
-          ctx.beginPath();
-          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
-          ctx.fill();
-          if (s.r > 1.3) {
-            ctx.beginPath();
-            ctx.arc(s.x, s.y, s.r * 3, 0, Math.PI * 2);
-            ctx.globalAlpha = s.alpha * 0.06;
-            ctx.fill();
-          }
-        }
+  
 
-        // Connections near cursor
-        ctx.globalAlpha = 1;
-        for (let i = 0; i < stars.length; i++) {
-          const dx = stars[i].x - mouse.x;
-          const dy = stars[i].y - mouse.y;
-          const md = Math.sqrt(dx * dx + dy * dy);
-          if (md < 180) {
-            const a = (1 - md / 180) * 0.4;
-            ctx.beginPath();
-            ctx.moveTo(stars[i].x, stars[i].y);
-            ctx.lineTo(mouse.x, mouse.y);
-            ctx.strokeStyle = `rgba(168, 85, 247, ${a})`;
-            ctx.lineWidth = 0.8;
-            ctx.stroke();
-          }
-          for (let j = i + 1; j < stars.length; j++) {
-            const sx = stars[i].x - stars[j].x;
-            const sy = stars[i].y - stars[j].y;
-            const sd = Math.sqrt(sx * sx + sy * sy);
-            if (sd < CONNECT_DIST) {
-              const nearMouse = Math.min(
-                Math.sqrt((stars[i].x - mouse.x) ** 2 + (stars[i].y - mouse.y) ** 2),
-                Math.sqrt((stars[j].x - mouse.x) ** 2 + (stars[j].y - mouse.y) ** 2)
-              );
-              const boost = nearMouse < 200 ? (1 - nearMouse / 200) * 0.3 : 0;
-              const a = (1 - sd / CONNECT_DIST) * (0.08 + boost);
-              ctx.beginPath();
-              ctx.moveTo(stars[i].x, stars[i].y);
-              ctx.lineTo(stars[j].x, stars[j].y);
-              ctx.strokeStyle = `rgba(99, 102, 241, ${a})`;
-              ctx.lineWidth = 0.5;
-              ctx.stroke();
-            }
-          }
-        }
+  
 
-        // Shooting stars
-        if (t % SHOOTING_INTERVAL === 0) shootingStars.push(new ShootingStar());
-        for (let i = shootingStars.length - 1; i >= 0; i--) {
-          shootingStars[i].update();
-          shootingStars[i].draw();
-          if (shootingStars[i].life <= 0) shootingStars.splice(i, 1);
-        }
+  
+    
+    
+  
 
-        ctx.globalAlpha = 1;
-        rafId = requestAnimationFrame(draw);
-      }
+  
 
-      const section = canvas.closest(".greeting-section");
-      const heroContent = section.querySelector(".hero-content");
-      const auroraBg = section.querySelector(".hero-aurora-bg");
+  
+  
 
-      section.addEventListener("mousemove", (e) => {
-        const r = canvas.getBoundingClientRect();
-        mouse.x = e.clientX - r.left;
-        mouse.y = e.clientY - r.top;
+  
+  
+  
 
-        const cx = window.innerWidth / 2;
-        const cy = window.innerHeight / 2;
-        const ox = (e.clientX - cx) / cx;
-        const oy = (e.clientY - cy) / cy;
+  
+  
+  
+  
+  
 
-        if (heroContent) {
-          heroContent.style.translate =
-            `${ox * -4}px ${oy * -3}px`;
-        }
-        if (auroraBg) {
-          auroraBg.style.transform =
-            `translate(${ox * 18}px, ${oy * 14}px)`;
-        }
-      });
+  
+  
 
-      section.addEventListener("mouseleave", () => {
-        mouse.x = -9999; mouse.y = -9999;
-        if (heroContent) heroContent.style.translate = "";
-        if (auroraBg) auroraBg.style.transform = "";
-      });
-      window.addEventListener("resize", init);
+  <section id="experience" class="home-section wg-experience   " style="padding: 25px 0 0px 0;" >
+    <div class="container">
+<div class="row">
+  <div class="col-12 col-lg-4 section-heading">
+    <h1>Experience</h1>
+  </div>
+  <div class="col-12 col-lg-8">
+    <table>
+<thead>
+<tr>
+<th>Role, organisation and highlights</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Associate Software Engineer</strong>, <a href="https://www.redhat.com/">Red Hat</a>, Pune. Owns ASA, a customer support automation system used by thousands daily, and built an MCP server, a Google ADK diagnostics agent, and an AI triage workflow that cut a multi-day process to about 30 minutes.</td>
+<td>Dec 2024 – Present</td>
+</tr>
+<tr>
+<td><strong>Apprentice</strong>, <a href="https://www.redhat.com/">Red Hat</a>, Pune. Containerised a Python/Flask app on OpenShift with CI/CD, and wrote 12 diagnostic rules.</td>
+<td>Jun 2024 – Dec 2024</td>
+</tr>
+<tr>
+<td><strong>Research Engineer Intern</strong>, BrainChain, Pune. Built a usage-analytics application, cut execution time by 73% with multithreading, and led a team of 4 that improved category-mapping accuracy by 23%.</td>
+<td>Dec 2023 – Apr 2024</td>
+</tr>
+<tr>
+<td><strong>SDET Trainee</strong>, Persistent Systems, Pune. Intensive training in Java, Selenium, Maven, and manual testing; top performance in the internship assessment.</td>
+<td>Jan 2024 – Jun 2024</td>
+</tr>
+<tr>
+<td><strong>Martian Internship Program</strong>, Persistent Systems, Pune. Training in DBMS, data structures, OOP, Linux, and Python.</td>
+<td>Jun 2023 – Aug 2023</td>
+</tr>
+<tr>
+<td><strong>Teaching Assistant</strong>, PCCOE, Pune. Guided first-year students through C/C++ labs and core data structures and algorithms.</td>
+<td>Aug 2023 – Nov 2023</td>
+</tr>
+<tr>
+<td><strong>Machine Learning &amp; Data Science Intern</strong>, PHN Technology, Pune. Improved predictive accuracy by 9% through data cleaning, EDA, and model optimisation.</td>
+<td>Apr 2023 – Jun 2023</td>
+</tr>
+</tbody>
+</table>
+  </div>
+</div>
+    </div>
+  </section>
 
-      let inView = true;
 
-      function start() {
-        if (reduceMotion || rafId !== null || !inView || document.hidden) return;
-        running = true;
-        rafId = requestAnimationFrame(draw);
-      }
 
-      function stop() {
-        running = false;
-        if (rafId !== null) cancelAnimationFrame(rafId);
-        rafId = null;
-      }
+      
 
-      init();
+    
+    
 
-      if (reduceMotion) {
-        // Honour reduced-motion: paint one static frame and leave it there.
-        running = true;
-        draw();
-        running = false;
-        cancelAnimationFrame(rafId);
-        rafId = null;
-      } else {
-        start();
-      }
+    
+    
+    
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/4.1.4/imagesloaded.pkgd.min.js" integrity="sha256-lqvxZrPLtfffUl2G/e7szqSvPBILGbwmsGE1MKlOi0Q=" crossorigin="anonymous"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js" integrity="sha256-CBrpuqrMhXwcLLUd5tvQ4euBHCdh7wGlDfNz8vbu/iI=" crossorigin="anonymous"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.2.5/jquery.fancybox.min.js" integrity="sha256-X5PoE3KU5l+JcX+w09p/wHl9AzK333C4hJ2I9S5mD4M=" crossorigin="anonymous"></script>
 
-      // Pause while the hero is off-screen or the tab is hidden to save CPU/battery.
-      if ("IntersectionObserver" in window) {
-        new IntersectionObserver(
-          (entries) => {
-            entries.forEach((entry) => {
-              inView = entry.isIntersecting;
-              if (inView) start();
-              else stop();
-            });
-          },
-          { threshold: 0 }
-        ).observe(section);
-      }
+      
 
-      document.addEventListener("visibilitychange", () => {
-        if (document.hidden) stop();
-        else start();
-      });
-    })();
-  </script>
+      
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/highlight.min.js" integrity="sha256-aYTdUrn6Ow1DDgh5JTc3aDGnnju48y/1c8s1dgkYPQ8=" crossorigin="anonymous"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/languages/r.min.js"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/languages/LaTeX.min.js"></script>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/languages/Markdown.min.js"></script>
+        
+      
+
+      
+      
+    
+
+    
+    
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.2.0/leaflet.js" integrity="sha512-lInM/apFSqyy1o6s89K4iQUKg6ppXEgsVxT35HbzUupEVRh2Eu9Wdl4tHj7dZO0s1uvplcYGmt3498TtHq+log==" crossorigin="anonymous"></script>
+    
+
+    
+    
+    <script>hljs.initHighlightingOnLoad();</script>
+    
+
+    
+    
+    <script>
+      const search_index_filename = "/index.json";
+      const i18n = {
+        'placeholder': "Search...",
+        'results': "results found",
+        'no_results': "No results found"
+      };
+      const content_type = {
+        'post': "Posts",
+        'project': "Projects",
+        'proj' : "Publications",
+        'talk' : "Talks"
+        };
+    </script>
+    
+
+    
+    
+
+    
+    
+    <script id="search-hit-fuse-template" type="text/x-template">
+      <div class="search-hit" id="summary-{{key}}">
+      <div class="search-hit-content">
+        <div class="search-hit-name">
+          <a href="{{relpermalink}}">{{title}}</a>
+          <div class="article-metadata search-hit-type">{{type}}</div>
+          <p class="search-hit-description">{{snippet}}</p>
+        </div>
+      </div>
+      </div>
+    </script>
+    
+
+    
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/3.2.1/fuse.min.js" integrity="sha256-VzgmKYmhsGNNN4Ph1kMW+BjoYJM2jV5i4IlFoeZA9XI=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/jquery.mark.min.js" integrity="sha256-4HLtjeVgH0eIB3aZ9mLYF6E8oU5chNdjU6p6rrXpl9U=" crossorigin="anonymous"></script>
+    
+
+    
+    
+
+    
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+      
+    
+    
+      
+    
+    
+    
+    <script src="js/academic.min.dc8c20cad35d4396103b7fd691c503a5.js"></script>
+
+    
+
+
+
+
+
+
+  
+  <div class="container">
+    <footer class="site-footer" style="margin-top: -1rem; margin-bottom: 0; padding-bottom: 0;">
+  
+
+  <p class="powered-by" style="margin-bottom: 0;">
+    &copy; 2026 Raj Firke
+
+    
+    <span class="float-right" aria-hidden="true">
+      <a href="#" id="back_to_top">
+        <span class="button_icon">
+          <i class="fas fa-chevron-up fa-2x"></i>
+        </span>
+      </a>
+    </span>
+    
+  </p>
+  
+  <style>
+    .footer-tribute {
+      font-size: 0.6rem;
+      color: #888;
+      margin-top: 0;
+      transition: all 0.3s ease;
+      text-align: center;
+    }
+    .footer-tribute:hover {
+      font-size: 0.8rem;
+      transform: scale(1.05);
+    }
+    .footer-tribute a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .footer-tribute a:hover {
+      text-decoration: underline;
+    }
+  </style>
+  <p class="footer-tribute">
+    Theme: <a href="https://github.com/HugoBlox/kit" target="_blank" rel="noopener">Academic</a> (MIT)
+  </p>
+</footer>
+
+  </div>
+  
+
+  
+<div id="modal" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Cite</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <pre><code class="tex hljs"></code></pre>
+      </div>
+      <div class="modal-footer">
+        <a class="btn btn-outline-primary my-1 js-copy-cite" href="#" target="_blank">
+          <i class="fas fa-copy"></i> Copy
+        </a>
+        <a class="btn btn-outline-primary my-1 js-download-cite" href="#" target="_blank">
+          <i class="fas fa-download"></i> Download
+        </a>
+        <div id="modal-error"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
 </body>
-
 </html>
