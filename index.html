@@ -310,13 +310,15 @@
   </div>
   <div class="col-12 col-lg-8">
     <h1>Biography</h1>
-    <p>I am an Associate Software Engineer on the Attachment Diagnostics team at <a href="https://www.redhat.com/">Red Hat</a>, based in Pune, India. I work on AI-enabled diagnostic and support systems, and have led multiple projects, including Diagnostics MCP and the Diagnostics Agent. I also led the development of Automated Support Assistant (ASA), a customer-facing support automation system integrated into live support workflows and used by thousands of customers daily.</p><p>Alongside engineering, I actively conduct research in AI safety and reliability. I am interested in whether AI systems behave as intended, how they fail, and whether we can reliably detect and measure those failures. My recent work focuses on LLM evaluation and the reliability of multi-step reasoning. Two of my first-author papers at the <strong>EMNLP 2026 Main Conference</strong> explore these questions: one examines benchmark dependence among top-performing LLMs, while the other studies how the risk of error changes across a reasoning chain. I also co-authored GreenBench, a benchmark measuring the energy consumption and carbon footprint of open-source LLM inference on Apple Silicon, accepted at <strong>ICCUBEA 2026</strong>.</p><p>I maintain <a href="https://github.com/rajfirke/provena" target="_blank" rel="noopener noreferrer">Provena</a>, an open-source context-governance library for agentic AI, and contribute to <a href="https://github.com/pytorch/pytorch" target="_blank" rel="noopener noreferrer">PyTorch</a> and <a href="https://github.com/vllm-project/vllm" target="_blank" rel="noopener noreferrer">vLLM</a>. During my undergraduate studies at PCCOE, Pune, I worked as a teaching assistant and served on the core team of the ACM student chapter. Since graduating, I have mentored students on their final-year projects and research for two years and have also served as an evaluator for student projects. My undergraduate capstone, Digital Brain, was developed in collaboration with BrainChain. I led backend development for a four-person team, building a system that used NLP and machine learning to categorise users' digital activity into a visual mind map. The project later resulted in a granted Indian patent.</p><p>I enjoy working at the intersection of building AI agents and evaluating their behaviour. I am particularly drawn to questions that emerge from real-world deployments: why systems fail, under what conditions they become unreliable, and what evidence can help us distinguish genuinely sound reasoning from convincing but incorrect outputs. Ultimately, I want to help build AI systems whose capabilities are matched by rigorous ways to understand, measure, and improve their reliability.</p>
+    <p>I am an Associate Software Engineer on the Attachment Diagnostics team at <a href="https://www.redhat.com/">Red Hat</a>, based in Pune, India. I am leading four systems on the team: Automated Support Assistant (ASA), Diagnostics MCP, the Diagnostics Agent, and Rule Effectiveness. ASA is a customer-facing support automation system integrated into live support workflows and used by thousands of customers daily.</p><p>Alongside engineering, I actively conduct research in AI safety and reliability. I am interested in whether AI systems behave as intended, how they fail, and whether we can reliably detect and measure those failures. My recent work focuses on LLM evaluation and the reliability of multi-step reasoning. Two of my first-author papers at the <strong>EMNLP 2026 Main Conference</strong> explore these questions: one examines benchmark dependence among top-performing LLMs, while the other studies how the risk of error changes across a reasoning chain. I also co-authored GreenBench, a benchmark measuring the energy consumption and carbon footprint of open-source LLM inference on Apple Silicon, accepted at <strong>ICCUBEA 2026</strong>.</p><p>I maintain <a href="https://github.com/rajfirke/provena" target="_blank" rel="noopener noreferrer">Provena</a>, an open-source context-governance library for agentic AI, and contribute to <a href="https://github.com/pytorch/pytorch" target="_blank" rel="noopener noreferrer">PyTorch</a> and <a href="https://github.com/vllm-project/vllm" target="_blank" rel="noopener noreferrer">vLLM</a>. During my undergraduate studies at PCCOE, Pune, I worked as a teaching assistant and served on the core team of the ACM student chapter. Since graduating, I have mentored students on their final-year projects and research for two years and have also served as an evaluator for student projects.</p><p>I enjoy working at the intersection of building AI agents and evaluating their behaviour. I am particularly drawn to questions that emerge from real-world deployments: why systems fail, under what conditions they become unreliable, and what evidence can help us distinguish genuinely sound reasoning from convincing but incorrect outputs. Ultimately, I want to help build AI systems whose capabilities are matched by rigorous ways to understand, measure, and improve their reliability.</p>
 
     <h1>Ongoing Projects</h1>
     <ul class="ul-interests">
-          <li><strong>Reasoning-chain failure analysis</strong>: studying how reasoning chains fail at scale.</li>
-          <li><strong>Provena</strong>: context governance for agentic AI, with audit trails and provenance validation.</li>
-          <li><strong>PyTorch and vLLM</strong>: upstream fixes in core framework and serving code.</li>
+          <li><strong>Benchmark validity</strong>: I am studying when benchmark rankings stop predicting how models behave in practice, building on <em>The Correlation Mirage</em>.</li>
+          <li><strong>Error risk in long reasoning chains</strong>: I am modelling how the risk of error changes across long reasoning chains, building on <em>When Does Reasoning Age?</em>.</li>
+          <li><strong>Energy and carbon in evaluation</strong>: I am treating energy use and carbon footprint as measured dimensions of LLM evaluation, building on GreenBench.</li>
+          <li><strong>Reliability of diagnostic agents</strong>: I am working on ways to measure how reliably AI diagnostic agents perform in live support workflows, starting with the Diagnostics Agent.</li>
+          <li><strong>Provena</strong>: I am developing context governance for agentic AI, with hash-chained audit trails, provenance validation, and an EU AI Act mapping.</li>
     </ul>
 
     <h3>News</h3>
@@ -324,6 +326,10 @@
   <div class="news-scroll" data-visible-rows="10" tabindex="0" role="region" aria-label="News; scroll for older updates">
     <table>
 <tbody>
+<tr>
+<td>Served as an evaluator for the <strong>PCCOE International Grand Challenge (Indradhanu 2026)</strong>.</td>
+<td>Dec 2026</td>
+</tr>
 <tr>
 <td>Reviewer for the <strong>SAFE Workshop at AAAI 2027</strong>.</td>
 <td>Nov 2026</td>
@@ -386,11 +392,12 @@
       <div class="col-md-5">
         <h3>Interests</h3>
         <ul class="ul-interests">
+          <li>AI safety and reliability</li>
           <li>LLM evaluation</li>
-          <li>Chain-of-thought monitoring</li>
-          <li>Agentic systems in production</li>
-          <li>LLM inference efficiency</li>
-          <li>AI safety</li>
+          <li>Reliability of multi-step reasoning</li>
+          <li>Governance and provenance for agentic AI</li>
+          <li>Energy-efficient LLM inference</li>
+          <li>Open-source AI infrastructure</li>
         </ul>
       </div>
       <div class="col-md-7">
@@ -686,31 +693,59 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Associate Software Engineer</strong>, <a href="https://www.redhat.com/">Red Hat</a>, Pune. Owns ASA, a customer support automation system used by thousands daily, and built an MCP server, a Google ADK diagnostics agent, and an AI triage workflow that cut a multi-day process to about 30 minutes.</td>
+<td><strong>Associate Software Engineer</strong>, <a href="https://www.redhat.com/">Red Hat</a>, Pune.
+<ul class="mb-0 pl-3">
+<li>Owns ASA, a customer support automation system used by thousands daily.</li>
+<li>Built an MCP server.</li>
+<li>Built a Google ADK diagnostics agent.</li>
+<li>Built an AI triage workflow that cut a multi-day process to about 30 minutes.</li>
+</ul></td>
 <td>Dec 2024 – Present</td>
 </tr>
 <tr>
-<td><strong>Apprentice</strong>, <a href="https://www.redhat.com/">Red Hat</a>, Pune. Containerised a Python/Flask app on OpenShift with CI/CD, and wrote 12 diagnostic rules.</td>
+<td><strong>Apprentice</strong>, <a href="https://www.redhat.com/">Red Hat</a>, Pune.
+<ul class="mb-0 pl-3">
+<li>Containerised a Python/Flask app on OpenShift with CI/CD.</li>
+<li>Wrote 12 diagnostic rules.</li>
+</ul></td>
 <td>Jun 2024 – Dec 2024</td>
 </tr>
 <tr>
-<td><strong>Research Engineer Intern</strong>, BrainChain, Pune. Built a usage-analytics application, cut execution time by 73% with multithreading, and led a team of 4 that improved category-mapping accuracy by 23%.</td>
+<td><strong>Research Engineer Intern</strong>, BrainChain, Pune.
+<ul class="mb-0 pl-3">
+<li>Built a usage-analytics application.</li>
+<li>Cut execution time by 73% with multithreading.</li>
+<li>Led a team of 4 that improved category-mapping accuracy by 23%.</li>
+</ul></td>
 <td>Oct 2023 – Apr 2024</td>
 </tr>
 <tr>
-<td><strong>SDET Trainee</strong>, Persistent Systems, Pune. Intensive training in Java, Selenium, Maven, and manual testing; top performance in the internship assessment.</td>
+<td><strong>SDET Trainee</strong>, Persistent Systems, Pune.
+<ul class="mb-0 pl-3">
+<li>Intensive training in Java, Selenium, Maven, and manual testing.</li>
+<li>Top performance in the internship assessment.</li>
+</ul></td>
 <td>Jan 2024 – Jun 2024</td>
 </tr>
 <tr>
-<td><strong>Martian Internship Program</strong>, Persistent Systems, Pune. Training in DBMS, data structures, OOP, Linux, and Python.</td>
+<td><strong>Martian Internship Program</strong>, Persistent Systems, Pune.
+<ul class="mb-0 pl-3">
+<li>Training in DBMS, data structures, OOP, Linux, and Python.</li>
+</ul></td>
 <td>Jun 2023 – Aug 2023</td>
 </tr>
 <tr>
-<td><strong>Teaching Assistant</strong>, PCCOE, Pune. Guided first-year students through BCE21ES01: Computer Programming and Problem Solving, covering C/C++ labs and core data structures and algorithms.</td>
+<td><strong>Teaching Assistant</strong>, PCCOE, Pune.
+<ul class="mb-0 pl-3">
+<li>Guided first-year students through BCE21ES01: Computer Programming and Problem Solving, covering C/C++ labs and core data structures and algorithms.</li>
+</ul></td>
 <td>Aug 2023 – Nov 2023</td>
 </tr>
 <tr>
-<td><strong>Machine Learning &amp; Data Science Intern</strong>, PHN Technology, Pune. Improved predictive accuracy by 9% through data cleaning, EDA, and model optimisation.</td>
+<td><strong>Machine Learning &amp; Data Science Intern</strong>, PHN Technology, Pune.
+<ul class="mb-0 pl-3">
+<li>Improved predictive accuracy by 9% through data cleaning, EDA, and model optimisation.</li>
+</ul></td>
 <td>Apr 2023 – Jun 2023</td>
 </tr>
 </tbody>
